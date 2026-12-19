@@ -23,3 +23,5 @@
 - can **NOT** be "glued together," with other flags,
 - if `=` character is after founden flag, than it ignores it and next characters, for example `exist_lf("a", 2, {"", "--a=b"})` will return *TRUE* (flag values support comming soon),
 - returns *FALSE* if flag doesn't exist or **at error**.
+
+## I made it for my own projects, so expect changing API.
