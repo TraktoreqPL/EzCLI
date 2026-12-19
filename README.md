@@ -19,7 +19,7 @@
 
 ### `NODISCARD PURE static inline BOOL exist_lf(char *flag, int argc, char **argv)`
 - returns *TRUE* if the *flag* exist in *argv* after `--` sign,
-- can be stopped by `--` argument
-- can **NOT** be "glued together," with other flags
+- can be stopped by `--` argument,
+- can **NOT** be "glued together," with other flags,
 - if `=` character is after founden flag, than it ignores it and next characters, for example `exist_lf("a", 2, {"", "--a=b"})` will return *TRUE* (flag values support comming soon),
 - returns *FALSE* if flag doesn't exist or **at error**.
